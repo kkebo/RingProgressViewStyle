@@ -71,7 +71,7 @@ jobs:
           key: ${{ runner.os }}-xcode-26.1.1-${{ hashFiles('Example.swiftpm/Package.resolved') }}
           restore-keys: ${{ runner.os }}-xcode-26.5.0-
       - run: xcodebuild -version
-      - run: xcodebuild build -scheme Example -destination "generic/platform=iOS Simulator" -derivedDataPath ./.derivedData -quiet -showBuildTimingSummary
+      - run: xcodebuild build -scheme Example -destination "generic/platform=iOS Simulator" -derivedDataPath ./.derivedData -quiet
   lint:
     runs-on: ubuntu-26.04-arm
     container: swift:6.4.2-resolute@sha256:0384f00cf80f81064a907c249a0ad56a1648906f65075a95b1827e88de666e21
